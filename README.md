@@ -8,7 +8,7 @@ Real-time global monitoring — flights, maritime, satellites, conflicts, earthq
 
 ## What's different from Osiris
 
-Osiris provides the engine: MapLibre GL renderer, 57 normalised API endpoints, live feeds. Meridian adds:
+Osiris provides the engine: MapLibre GL renderer, normalised API endpoints, live feeds. Meridian adds:
 
 | Layer | Where |
 |-------|-------|
@@ -43,7 +43,7 @@ See `DOCKER.md` for details.
 
 ---
 
-## Osiris API (inherited, no changes)
+## Osiris API (inherited)
 
 Illustrative routes. Feeds can be unavailable or degraded; some need provider credentials (see `.env.example`).
 
