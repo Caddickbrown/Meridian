@@ -1,9 +1,9 @@
 name: Publish Docker image
 
 on:
+  # Only a tagged release or a manual run, never every push or PR (Dan, 14 Dec).
   push:
-    branches: [master]
-    tags: ["v*.*.*"]
+    tags: ['v*.*.*']
   workflow_dispatch:
 
 # Two quick pushes to master must not race to overwrite the `latest` tag.
