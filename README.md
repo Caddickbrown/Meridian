@@ -21,7 +21,7 @@ Osiris provides the engine: MapLibre GL renderer, 57 normalised API endpoints, l
 | Regional Google News RSS | `src/lib/meridian-data.ts` |
 | Agent layer (domain specialists) | `src/agents/` *(TODO)* |
 
-All Osiris API routes are inherited unchanged at `/api/*`.
+Meridian started with Osiris routes at `/api/*` but maintains them in this fork; they are not an unchanged upstream API contract. For example, `/api/stats` now serves a shared snapshot with background refresh. See the route source for current behaviour.
 
 ---
 
@@ -29,7 +29,7 @@ All Osiris API routes are inherited unchanged at `/api/*`.
 
 ```bash
 npm install
-cp .env.example .env      # optional — all core features work without keys
+cp .env.example .env      # configure optional providers you need
 npm run dev               # → http://localhost:3000
 ```
 
@@ -45,7 +45,7 @@ See `DOCKER.md` for details.
 
 ## Osiris API (inherited, no changes)
 
-57 endpoints, no keys required for core feeds:
+Illustrative routes. Feeds can be unavailable or degraded; some need provider credentials (see `.env.example`).
 
 ```bash
 curl http://localhost:3000/api/stats       # aggregate counters
